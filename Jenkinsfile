@@ -12,7 +12,8 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'master', url: 'https://github.com/Sandhya-TS203/MavenAnsibleWebApp01-CICD.git'
+                git branch: 'master',
+                credentialsId:'github-token' url: 'https://github.com/Sandhya-TS203/MavenAnsibleWebApp01_CICD.git'
             }
         }
 
